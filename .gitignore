@@ -1,0 +1,7 @@
+third_party/
+build/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+linkbot/_lib/
+.venv/

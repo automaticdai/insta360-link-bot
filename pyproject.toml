@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linkbot"
+version = "0.1.0"
+description = "Control Insta360 Link / Link 2 webcams via Insta360's official Link SDK"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.5"]
+dev = ["pytest", "pyte"]
+
+[project.scripts]
+linkbot = "linkbot.cli:main"
+
+[tool.setuptools]
+packages = ["linkbot"]
+
+[tool.setuptools.package-data]
+linkbot = ["_lib/*.so"]
